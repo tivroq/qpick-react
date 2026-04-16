@@ -1,0 +1,52 @@
+.header {
+  display: flex;
+  justify-content: flex-start ;
+  align-items: baseline;
+  padding: 15px 8px;
+}
+
+.logo {
+  font-weight: bold;
+  gap: 20px;
+  width: 105px;
+  height:50px ;
+  font-weight: 700;
+ 
+}
+
+.header__center {
+width: 255px;
+height: 21px;
+
+}
+
+.select {
+  padding: 1px;
+  border: none;
+  height: 30px;
+  font-size: 19px;
+  background: rgb(227, 225, 225);
+}
+
+.header__right {
+  display: flex;
+  gap: 20px;
+  margin-left:auto;
+}
+
+.icon {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: orange;
+  color: white;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 2px 6px;
+}
